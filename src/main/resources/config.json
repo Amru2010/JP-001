@@ -1,0 +1,5 @@
+{
+  "scanDirectories": [
+    "<path_to_directory>/JP-001/test-apps"
+  ]
+}

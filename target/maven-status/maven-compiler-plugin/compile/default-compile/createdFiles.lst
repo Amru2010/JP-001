@@ -1,0 +1,17 @@
+com\jp001\service\ApplicationService.class
+com\jp001\config\ConfigManager$2.class
+com\jp001\model\ApplicationFile.class
+com\jp001\model\CategoryRule$Match.class
+com\jp001\scanner\FileScanner$1.class
+com\jp001\util\LoggerUtil.class
+com\jp001\App.class
+com\jp001\controller\ApplicationController.class
+com\jp001\model\CategoryRule.class
+com\jp001\duplicate\DuplicateDetector.class
+com\jp001\categorizer\RuleEngine.class
+com\jp001\scanner\FileScanner.class
+com\jp001\hash\HashGenerator.class
+com\jp001\categorizer\Categorizer.class
+com\jp001\config\ConfigManager.class
+com\jp001\manager\DuplicateManager.class
+com\jp001\config\ConfigManager$1.class

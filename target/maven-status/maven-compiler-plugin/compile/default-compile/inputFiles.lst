@@ -1,0 +1,13 @@
+<path to directory>\JP-001\src\main\java\com\jp001\App.java
+<path to directory>\JP-001\src\main\java\com\jp001\categorizer\Categorizer.java
+<path to directory>\JP-001\src\main\java\com\jp001\categorizer\RuleEngine.java
+<path to directory>\JP-001\src\main\java\com\jp001\config\ConfigManager.java
+<path to directory>\JP-001\src\main\java\com\jp001\controller\ApplicationController.java
+<path to directory>\JP-001\src\main\java\com\jp001\duplicate\DuplicateDetector.java
+<path to directory>\JP-001\src\main\java\com\jp001\hash\HashGenerator.java
+<path to directory>\JP-001\src\main\java\com\jp001\manager\DuplicateManager.java
+<path to directory>\JP-001\src\main\java\com\jp001\model\ApplicationFile.java
+<path to directory>\JP-001\src\main\java\com\jp001\model\CategoryRule.java
+<path to directory>\JP-001\src\main\java\com\jp001\scanner\FileScanner.java
+<path to directory>\JP-001\src\main\java\com\jp001\service\ApplicationService.java
+<path to directory>\JP-001\src\main\java\com\jp001\util\LoggerUtil.java

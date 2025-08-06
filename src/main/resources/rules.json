@@ -1,0 +1,16 @@
+[
+  {
+    "category": "Games",
+    "match": {
+      "pathContains": ["game", "steam"],
+      "nameRegex": ".*(game|play|fps).*"
+    }
+  },
+  {
+    "category": "Productivity",
+    "match": {
+      "pathContains": ["office", "docs"],
+      "nameRegex": ".*(word|excel|notion).*"
+    }
+  }
+] 
